@@ -15,6 +15,9 @@ Based in Pakistan, I build web applications and automation tools that replace re
 
 ## 🚀 Top Projects
 
+### [AI-Visibility Scorecard](https://ai-visibility-scorecard-gamma.vercel.app/) (live product)
+White-label AI visibility reports for local agencies: see whether AI recommends your client or a competitor, with a client-ready fix list. Live product, $10 pilot.
+
 ### [ReviewSniper](https://github.com/usama786579123f-del/Reviewsniper)
 AI-powered Google review management dashboard with leads, clients, analytics and export — built with Express, Vite, TypeScript and MongoDB. Its companion [reviewsniper-scraper](https://github.com/usama786579123f-del/reviewsniper-scraper) is a Python and Playwright scraper scanning 259 niche/city combinations every 6 hours to find businesses hurt by bad reviews.
 
