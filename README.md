@@ -15,6 +15,8 @@ Based in Pakistan, I build web applications and automation tools that replace re
 
 ## 🚀 Top Projects
 
+### [Weather-Aware Truck Routing](https://weather-truck-routing-ebon.vercel.app/) — React + Django, arrival-time weather risk for truck routes. Live: https://weather-truck-routing-ebon.vercel.app/ · Code: https://github.com/usama786579123f-del/weather-truck-routing
+
 ### [AI-Visibility Scorecard](https://ai-visibility-scorecard-gamma.vercel.app/) (live product)
 White-label AI visibility reports for local agencies: see whether AI recommends your client or a competitor, with a client-ready fix list. Live product, $10 pilot.
 
